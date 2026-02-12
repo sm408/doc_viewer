@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Atlas Docs Viewer</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <div class="bg-grid" aria-hidden="true"></div>
+
+    <header class="topbar">
+      <div class="topbar-main">
+        <div class="topbar-left">
+          <button id="navToggle" class="icon-btn mobile-only" aria-label="Open navigation">Menu</button>
+          <div class="brand">
+            <span class="brand-mark">A</span>
+            <span class="brand-text">Atlas Docs</span>
+          </div>
+        </div>
+        <div class="topbar-center">
+          <div class="search-shell">
+            <span class="search-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" width="14" height="14">
+                <circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="1.8"></circle>
+                <path d="M20 20L16.9 16.9" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"></path>
+              </svg>
+            </span>
+            <input id="searchInput" type="search" placeholder="Search..." autocomplete="off" />
+            <kbd>Ctrl K</kbd>
+            <div id="searchResults" class="search-results hidden" role="listbox"></div>
+          </div>
+        </div>
+        <div class="topbar-right"></div>
+      </div>
+      <div class="topbar-sub">
+        <nav id="topMenu" class="top-menu" aria-label="Top level sections"></nav>
+      </div>
+    </header>
+    <div id="scrollProgress" class="scroll-progress" aria-hidden="true"></div>
+
+    <div id="mobileBackdrop" class="mobile-backdrop"></div>
+
+    <div class="workspace">
+      <aside id="leftPane" class="left-pane">
+        <div class="pane-head">
+          <h2>Docs</h2>
+        </div>
+        <div id="treeView" class="tree-view"></div>
+      </aside>
+
+      <main class="main-pane">
+        <div id="docMeta" class="doc-meta"></div>
+        <article id="docContent" class="doc-content"></article>
+      </main>
+
+      <aside class="right-pane">
+        <div class="pane-head">
+          <h2>On this page</h2>
+        </div>
+        <nav id="toc" class="toc"></nav>
+      </aside>
+    </div>
+
+    <script src="/app.js"></script>
+  </body>
+</html>
